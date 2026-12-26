@@ -1,0 +1,298 @@
+# Azerbaijani translation for postr.
+# Copyright (C) 2026 postr's COPYRIGHT HOLDER
+# This file is distributed under the same license as the postr package.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: postr master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/postr/issues/\n"
+"POT-Creation-Date: 2023-01-28 21:34+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../data/postr.desktop.in.in.h:1 ../src/AboutDialog.py:27
+#: ../src/AuthenticationDialog.py:40 ../src/postr.glade.h:1
+#: ../src/postr.py:1002
+msgid "Flickr Uploader"
+msgstr "Flickr yükləyicisi"
+
+#: ../data/postr.desktop.in.in.h:2
+msgid "Upload photos to Flickr"
+msgstr "Fotoları Flickr-ə yükləyin"
+
+#: ../data/postr.desktop.in.in.h:3
+msgid "Flickr;Image;Picture;Photo;Uploader;"
+msgstr "Flickr;Şəkil;Foto;Yükləyici;Image;Picture;Photo;Uploader;"
+
+#: ../nautilus/postrExtension.py:81
+msgid "Upload to Flickr..."
+msgstr "Flickr-ə yüklə…"
+
+#: ../nautilus/postrExtension.py:82
+msgid "Upload the selected files into Flickr"
+msgstr "Seçilmiş faylları Flickr-ə yüklə"
+
+#: ../src/AuthenticationDialog.py:42
+msgid "Continue"
+msgstr "Davam et"
+
+#: ../src/AuthenticationDialog.py:47
+msgid ""
+"Postr needs to login to Flickr to upload your photos. Please click on the "
+"link below to login to Flickr."
+msgstr ""
+"Fotolarınızı yükləmək üçün Postr Flickr-ə daxil olmalıdır. Flickr-ə daxil "
+"olmaq üçün aşağıdakı keçidə klikləyin."
+
+#: ../src/AuthenticationDialog.py:55 ../src/AuthenticationDialog.py:57
+msgid "Login to Flickr"
+msgstr "Flickr-ə daxil ol"
+
+#: ../src/ErrorDialog.py:27
+msgid "An error occurred"
+msgstr "Xəta baş verdi"
+
+#: ../src/ErrorDialog.py:49
+msgid "Details"
+msgstr "Təfərrüatlar"
+
+#: ../src/ImageList.py:79
+msgid "No title"
+msgstr "Başlıqsız"
+
+#: ../src/LicenseCombo.py:29
+msgid "Default"
+msgstr "Standart"
+
+#: ../src/postr.glade.h:2
+msgid "_File"
+msgstr "_Fayl"
+
+#: ../src/postr.glade.h:3
+msgid "_Add Photos..."
+msgstr "Foto əlavə _et…"
+
+#: ../src/postr.glade.h:4
+msgid "_Remove Photos"
+msgstr "Fotoları _sil"
+
+#: ../src/postr.glade.h:5
+msgid "_Save session"
+msgstr "Seansı _saxla"
+
+#: ../src/postr.glade.h:6
+msgid "_Load session"
+msgstr "Seansı _yüklə"
+
+#: ../src/postr.glade.h:7
+msgid "_Switch user..."
+msgstr "İstifadəçini _dəyiş…"
+
+#: ../src/postr.glade.h:8
+msgid "_Upload"
+msgstr "_Göndər"
+
+#: ../src/postr.glade.h:9
+msgid "Select"
+msgstr "Seç"
+
+#: ../src/postr.glade.h:10
+msgid "Dese_lect All"
+msgstr "Hamısının seçimini _ləğv et"
+
+#: ../src/postr.glade.h:11
+msgid "_Invert Selection"
+msgstr "Seçimi _tərsinə çevir"
+
+#: ../src/postr.glade.h:12
+msgid "_Help"
+msgstr "_Kömək"
+
+#: ../src/postr.glade.h:13
+msgid "_Contents"
+msgstr "_Mündəricat"
+
+#: ../src/postr.glade.h:14
+msgid "Add Photos..."
+msgstr "Foto əlavə et…"
+
+#: ../src/postr.glade.h:15
+msgid "Remove Photos"
+msgstr "Fotoları sil"
+
+#: ../src/postr.glade.h:16
+msgid "Rename"
+msgstr "Adını dəyiş"
+
+#: ../src/postr.glade.h:17
+msgid "_Title:"
+msgstr "_Başlıq:"
+
+#: ../src/postr.glade.h:18
+msgid "_Description:"
+msgstr "_Təsvir:"
+
+#: ../src/postr.glade.h:19
+msgid "Ta_gs:"
+msgstr "_Etiketlər:"
+
+#: ../src/postr.glade.h:20
+msgid "Add to _Set:"
+msgstr "_Dəstə əlavə et:"
+
+#: ../src/postr.glade.h:21
+msgid "Send to Groups"
+msgstr "Qruplara göndər"
+
+#: ../src/postr.glade.h:22
+msgid "_Visible in search results"
+msgstr "Axtarış nəticələrində _görünsün"
+
+#: ../src/postr.glade.h:23
+msgid "_Privacy:"
+msgstr "_Məxfilik:"
+
+#: ../src/postr.glade.h:24
+msgid "_Safety:"
+msgstr "Tə_hlükəsizlik:"
+
+#: ../src/postr.glade.h:25
+msgid "_Content type:"
+msgstr "Məzmun _növü:"
+
+#: ../src/postr.glade.h:26
+msgid "_License:"
+msgstr "_Lisenziya:"
+
+#: ../src/postr.glade.h:27
+msgid "Privacy, Safety, Type and License"
+msgstr "Məxfilik, təhlükəsizlik, növ və lisenziya"
+
+#: ../src/postr.py:397
+msgid "Add Photos"
+msgstr "Foto əlavə et"
+
+#: ../src/postr.py:409
+msgid "Images"
+msgstr "Şəkillər"
+
+#: ../src/postr.py:414
+msgid "All Files"
+msgstr "Bütün fayllar"
+
+#: ../src/postr.py:485
+msgid "<b>Currently Uploading</b>"
+msgstr "<b>Hazırda yüklənir</b>"
+
+#: ../src/postr.py:486
+msgid ""
+"Photos are still being uploaded. Are you sure you want to quit? You can also"
+" save your pending upload set for later."
+msgstr ""
+"Fotolar hələ yüklənir. Çıxmaq istədiyinizə əminsiniz? Gözləyən yükləmə "
+"dəstinizi sonrası üçün də saxlaya bilərsiniz."
+
+#: ../src/postr.py:501
+msgid "<b>Photos to be uploaded</b>"
+msgstr "<b>Yüklənəcək fotolar</b>"
+
+#: ../src/postr.py:502
+msgid ""
+"There are photos pending to be uploaded. Are you sure you want to quit? You "
+"can also save your pending upload set for later."
+msgstr ""
+"Yüklənməyi gözləyən fotolar var. Çıxmaq istədiyinizə əminsiniz? Gözləyən "
+"yükləmə dəstinizi sonrası üçün də saxlaya bilərsiniz."
+
+#: ../src/postr.py:792
+#, python-format
+msgid "Image %s is too large, images must be no larger than %dMB in size."
+msgstr "%s şəkli çox böyükdür, şəkillərin ölçüsü %d MB-dan böyük olmamalıdır."
+
+#: ../src/postr.py:968
+#, python-format
+msgid "Uploading %(index)d of %(count)d"
+msgstr "Yüklənir: %(index)d / %(count)d"
+
+#: ../src/postr.py:971
+#, python-format
+msgid "Flickr Uploader (%(index)d/%(count)d)"
+msgstr "Flickr yükləyicisi (%(index)d/%(count)d)"
+
+#: ../src/postr.py:1018
+msgid "Some Files does not exist or are currently inaccessible."
+msgstr "Bəzi fayllar mövcud deyil və ya hazırda əlçatan deyil."
+
+#: ../src/postr.py:1379
+#, python-format
+msgid ""
+"You are logged in as %s but loading\n"
+"an upload set for %s"
+msgstr ""
+"%s kimi daxil olmusunuz, lakin\n"
+"%s üçün yükləmə dəstini açırsınız"
+
+#: ../src/postr.py:1383 ../src/postr.py:1400
+msgid ""
+"Do you want to continue with the load?  You will not import photoset "
+"information."
+msgstr ""
+"Yükləməyə davam etmək istəyirsiniz? Foto dəsti məlumatları idxal "
+"edilməyəcək."
+
+#: ../src/postr.py:1396
+#, python-format
+msgid ""
+"You are not logged in but loading\n"
+"an upload set for %s"
+msgstr ""
+"Daxil olmamısınız, lakin\n"
+"%s üçün yükləmə dəstini açırsınız"
+
+#: ../src/ProgressDialog.py:59
+msgid "Uploading"
+msgstr "Yüklənir"
+
+#: ../src/SetCombo.py:26
+msgid "None"
+msgstr "Heç biri"
+
+#: ../src/SetCombo.py:27
+#, python-format
+msgid "Create Photoset \"%s\""
+msgstr "\"%s\" foto dəstini yarat"
+
+#: ../src/SetCombo.py:29
+msgid "new photoset (%m-%d-%y)"
+msgstr "yeni foto dəsti (%d-%m-%y)"
+
+#: ../src/SetCombo.py:144
+msgid "Name for the new photoset:"
+msgstr "Yeni foto dəstinin adı:"
+
+#: ../src/StatusBar.py:41
+#, python-format
+msgid "Logged in as <b>%s</b>.  "
+msgstr "<b>%s</b> kimi daxil olmusunuz.  "
+
+#: ../src/StatusBar.py:44
+#, python-format
+msgid "You can upload %(quota)s this month, and have %(to_upload)s to upload."
+msgstr "Bu ay %(quota)s yükləyə bilərsiniz, yüklənəcək həcm: %(to_upload)s."
+
+#: ../src/StatusBar.py:46
+#, python-format
+msgid "You can upload %(quota)s this month."
+msgstr "Bu ay %(quota)s yükləyə bilərsiniz."
+
+#: ../src/StatusBar.py:48
+#, python-format
+msgid "%(to_upload)s to upload."
+msgstr "Yüklənəcək həcm: %(to_upload)s."
